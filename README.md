@@ -1,0 +1,1 @@
+Breaks down how many pitchers each team needs based on past performance. I classify each type of pitcher based on stamina, then calculate how many pitchers each team would need without overusing or over-working a pitcher.
